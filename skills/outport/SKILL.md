@@ -1,6 +1,6 @@
 ---
 name: outport
-description: Manage dev ports with Outport. Use when setting up a new project, adding services, resolving port conflicts, configuring monorepo cross-service URLs, or working with worktrees and multiple instances. Triggers on "outport", "port conflict", "port allocation", "dev ports", "outport.yml", "port management", "env var ports", "computed values", "cross-service URLs", "CORS origins from ports", ".test domains", "local DNS", "reverse proxy", "cookie isolation", "tunnel", "share localhost", "public URL", "cloudflare tunnel", "outport doctor", "health check", "diagnose outport", "QR code", "mobile access", "phone testing", "LAN IP", "hostname aliases", "multiple hostnames", "subdomain routing". Also use when the user mentions running multiple instances of a project, worktree port setup, or when services need to discover each other's URLs.
+description: Manages dev ports with Outport (`outport.yml`), which gives each service a stable port and a `.test` hostname and writes them to `.env`. Use when setting up a project's dev ports, adding services, resolving a port conflict, wiring cross-service URLs or CORS origins, running several instances or worktrees of a project, opening a local app on a phone or through a public tunnel, or diagnosing Outport itself.
 ---
 
 # Outport — Dev Port Manager
